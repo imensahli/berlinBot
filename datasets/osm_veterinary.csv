@@ -1,0 +1,189 @@
+osm_type;osm_id;lat;lon;name;cuisine;brand;operator;access;surface;opening_hours;wheelchair;addr:postcode
+node;268917040;52.495684199999985;13.4052329;Tierarztpraxis am Urbanhafen;;;;;;Mo-Sa 10:00-12:00, Mo 17:00-19:00, Tu,We,Fr 16:00-18:00, Th 17:00-19:00;no;10961
+node;299795048;52.606286299999994;13.479554800000003;Dr. med. vet. Elke Hartwig;;;;;;Mo,Tu,Th,Fr 10:00-12:00, Mo-Fr 15:00-18:00;limited;13125
+node;347294456;52.42972159999999;13.3201326;Tierarztpraxis Dr. Bernhard Sörensen;;;;;;"Mo-Fr 09:00-20:00; Sa, Su 10:00-18:00";yes;12207
+node;394867279;52.5351995;13.2705734;Tierarztpraxis Jeanette Koepsel;;;;;;;;
+node;411550894;52.5095114;13.5896353;Kleintierarztpraxis Berlin Kaulsdorf;;;"Dr. Berit Miels;Dr. Mathias Kochert";;;"Mo-Fr 09:00-19:00 open ""tel. Terminvereinbarung erforderlich"", week 01-53/2 Sa 09:00-12:00 open ""tel. Terminvereinbarung erforderlich""; Dec 23-26 off; Dec 31-Jan 02 off; PH off";;12621
+node;581887970;52.42881729999999;13.193529100000001;Eva Klein;;;;;;;;
+node;603392630;52.4302981;13.2373596;Klein- und Heimtierklinik;;;Freie Universität Berlin;;;Mo-Fr 09:00-13:00,14:00-16:00;yes;14163
+node;702363921;52.4042597;13.5071658;Tierarztpraxis im Frauenviertel - Firchow;;;;;;Mo-Fr 10:00-12:00, Mo,Tu,Th 17:00-19:00, Fr 16:00-18:00;limited;
+node;703135335;52.460887799999995;13.121554;Kleintierpraxis Kladow;;;;;;;;14089
+node;978560965;52.45310779999999;13.5245669;Carsten Schiller;;;;;;"Mo,Tu 10:00-12:00,15:00-18:00; We 15:00-18:00; Th;Fr 10:00-12:00,15:00-18:00";no;12439
+node;1003123264;52.4232758;13.436755400000001;Tierarztpraxis Dr. C. Lewandowski und Dr. S. Klug;;;;;;;no;
+node;1069431810;52.5870846;13.2811455;TiergesundheitsTeam Berlin;;;Gabriele C. Müller;;;"Tu,Th,Fr 10:00-12:00,17:00-19:00; We 17:00-18:00; Mo 16:00-18:00; Mo ""Vormittags nach Vereinbarung""; Sa ""nach Vereinbarung""";limited;13507
+node;1139485719;52.46441099999999;13.339531900000003;Tierarztpraxis Feuerbachstraße;;;"Dr. med. vet. A. Sillinger;Dr. med. vet. A. Bahr";;;"Mo-Su 09:00-12:00; Mo-Fr 16:00-20:00";no;12163
+node;1158920335;52.607460499999995;13.41982;Tierarztpraxis Kammbach;;;;;;;yes;13127
+node;1169112227;52.528146199999995;13.4501959;Tierarztpraxis am Velodrom;;;;;;"Mo 12:00-19:00; Tu,Th,Fr 10:00-17:00; We 10:00-16:00; Sa 10:00-13:00; Su,PH off";limited;10407
+node;1244610778;52.5121271;13.4195273;Dipl.-vet.-med. Jörg Porada;;;;;;;;
+node;1247761224;52.52900989999999;13.4684992;Tierarztpraxis;;;;;;"Mo,Tu,Th,Fr 09:30-11:00,16:30-19:00; We 17:00-20:00; Sa 10:00-12:00";yes;
+node;1309566310;52.595872199999995;13.334965300000002;Bella brazil waxing studio;;;;;;;;
+node;1352697273;52.55251849999999;13.4154857;DVM J. Rafael;;;;;;Mo,We 09:00-12:00,15:00-19:00, Tu,Th 09:00-11:00,14:00-18:00, Fr 09:00-12:00, Sa 09:00-11:00;limited;
+node;1387989062;52.47897929999999;13.2848224;Dr. König;;;;;;"Mo-Sa 10:00-12:00; Mo,Tu,Th,Fr 16:00-18:00";;
+node;1431365727;52.47876099999999;13.2825498;;;;;;;;;
+node;1444862410;52.446327800000006;13.4543051;Flidais;;;;;;;;12359
+node;1464419364;52.5536467;13.4483752;Ullrich Mattke;;;;;;"Mo-Th 09:00-12:00,15:00-19:00; Sa 10:00-12:00; Fr 09:00-12:00,15:00-17:00";;13086
+node;1492682203;52.5355029;13.5426037;;;;;;;;;12685
+node;1504191018;52.4617945;13.4350014;Tierarztpraxis O.C. Lombardi;;;;;;Mo-Sa 10:00-12:00, Mo,Th 16:00-19:00, Tu,Fr 16:00-18:00;limited;12347
+node;1607627062;52.5303117;13.1363236;Naturheilpraxis Dr. Hanik;;;;;;;;
+node;1766858344;52.583889299999996;13.3006927;Tierarztpraxis Tanja Lück;;;;;;"Mo-We 09:00-13:00,16:00-19:00; Th 15:00-20:00; Fr 09:00-13:00,16:00-19:00; PH off";;13509
+node;1791397445;52.4544641;13.5780156;Tierarzt-Praxis Ralf Boxhammer;;;;;;"Mo,We 09:00-12:00; Tu,Th,Fr 14:00-17:00; Sa,Su 11:00-13:00";no;
+node;1832317052;52.465438999999996;13.488967100000002;Tierarztpraxis Michael Voigt;;;;;;"Mo 09:00-12:00,15:00-18:00; Tu 13:00-18:00; We 09:00-12:00; Th 09:00-12:00,15:00-18:00; Fr 13:00-18:00";;12437
+node;1882067156;52.4998738;13.3142714;filu;;;;;;"Mo-Fr 08:15-20:00; Sa 08:15-10:00";limited;10707
+node;1905963733;52.497395999999995;13.324546400000001;Tierarztpraxis Bärenwiese/ Tiernotarzt Berlin;;;;;;"Mo-Fr 08:00-20:00; Sa 10:00-13:00";limited;10719
+node;1914085674;52.47887049999999;13.326923300000002;Tierarztpraxis am Bundesplatz;;;;;;"Mo,Tu,Th,Fr 09:00-12:00,16:00-18:00; We 09:00-11:00; Sa 10:00-12:00";;10715
+node;1965863459;52.49695639999999;13.4325994;Dr. Demmler, Dr. Wehming;;;;;;"Mo-Fr 10:00-12:00,16:00-19:00; Sa 10:00-12:00; Su 10:00-11:00";;10999
+node;1978736705;52.43807279999999;13.5481783;Tierarzt Scheibner;;;;;;"Mo-Sa 09:00-11:00; Mo,We 16:00-18:30; Tu 18:30-20:30; Fr 16:00-18:00; PH off  || ""Nach Vereinbarung""";yes;12489
+node;2000251280;52.50930900000001;13.2859209;Tierarztpraxis am Lietzenseepark;;;Tierarztpraxis am Lietzenseepark GmbH;;;"Mo-Fr 09:00-19:00; Sa 11:00-13:00";;14057
+node;2018939619;52.43122699999999;13.256156500000001;Tierarztpraxis Dr. H. Brieger;;;;;;"Mo-We, Fr 09:30-11:00,16:00-19:00; Th 16:00-19:00; Sa 09:30-11:00";;
+node;2021286582;52.503473;13.306798300000002;Esther Bartels;;;;;;;yes;
+node;2099577566;52.4127843;13.541714000000002;Tierarztpraxis Dr. Veit-Uwe Stuhrberg;;;;;;"Mo,Tu,Th,Fr 09:00-11:00,16:00-19:00; We 09:00-11:00; Sa 09:00-11:00";no;12524
+node;2132599964;52.541678;13.5721215;Dr. med. vet. Ulrich Bemm;;;;;;"Mo 13:00-18:00, Tu 10:00-15:00; We 10:00-15:00; Th 13:00-18:00; Fr 10:00-15:00";yes;12685
+node;2136188609;52.54541999999999;13.5719026;Tierarztpraxis Vesmes;;;Joel Vesmes;;;"Mo 09:00-12:00, 16:00-20:00; Tu 09:00-12:00, 16:00-20:00; We 16:00-20:00; Th 09:00-12:00, 16:00-20:00; Fr 09:00-12:00, 16:00-20:00";yes;12685
+node;2303053618;52.5477287;13.202257400000002;Tierärztliche Gemeinschaftspraxis Frank Kühnapfel, Mareen Lucke, Daniela Treeck;;;;;;"Mo-Fr 10:00-18:00; Sa 10:00-14:00 || Su 10:00-12:00 open ""Emergency only""";no;
+node;2420872095;52.528636299999995;13.3412782;Dr. Wolfgang Hoffmann;;;;;;Mo-Fr 10:00-12:00,15:00-18:00;no;
+node;2444304869;52.5490713;13.4937991;Kleintierpraxis Dr. Jana Pohlenz;;;;;;;;13053
+node;2444308316;52.553504499999995;13.49705;Tierarzt Dr. Niels Lösch;;;;;;;;13053
+node;2509134926;52.46177839999999;13.5859364;Praxis im Märchenviertel;;;Anette Rudelt;;;"Mo 14:00-18:00, Tu,Th 09:00-12:00, We 15:00-19:00; PH off";no;
+node;2525117416;52.5883891;13.429743000000002;Medivet Berlin Pankow;;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-16:00; Su 11:00-13:00";yes;13127
+node;2674384521;52.44783069999999;13.3865847;Tierarztpraxis Tempelhof;;;;;;;;
+node;2746780787;52.450533699999994;13.341032399999998;Dr. med. vet. Jeanette Sagawe;;;;;;"Mo-Fr 09:00-13:00,16:00-20:00; Sa 10:00-16:00";;12169
+node;2952593533;52.396094999999995;13.161149;Bania;;;;;;;;
+node;3065368552;52.41078769999999;13.403669;Tierarztpraxis Dr. Koch;;;Dr. Christian Koch;;;"Mo,We,Fr 09:00-14:00; Tu,Th 15:00-20:00";no;12305
+node;3080776284;52.5061832;13.3494203;Tierärzliche Praxis am Lützowufer;;;;;;"Fr 09:00-13:00; Mo-Th 09:00-13:00, 14:00-18:00";;10787
+node;3098125229;52.52882829999999;13.4082068;Kleintierpraxis in der Torstraße;;;;;;;;
+node;3133634694;52.461493299999994;13.5131144;Praxis Tierzuliebe;;;Miriam Bertram;;;"Mo,Tu,Th,Fr 10:00-18:00; Sa 10:00-14:00; Su 11:00-13:00";yes;12459
+node;3178164316;52.46993189999999;13.3395083;Dirk Trimpe;;;;;;Mo-Sa 10:00-12:30, Mo,Tu,Th,Fr 17:00-19:00, We 10:00-12:30;no;12159
+node;3284006061;52.56195700000001;13.353401;Tierarztpraxis Andrea Reich;;;Andrea Reich;;;"Mo 10:00-18:00; Th,Fr 10:00-16:00; Tu 10:00-14:00; We 14:00-18:00";no;13407
+node;3444597275;52.48076939999999;13.3623013;Tierarztpraxis am Südkreuz;;;;;;Mo-Fr 10:00-12:00, Mo,We 16:00-19:00, Tu,Th,Fr 16:00-18:00;no;10829
+node;3649210316;52.5496022;13.4168501;Tierarztpraxis an den Allee-Arcaden;;;Anne Gamalski;;;"Tu,Th 09:00-12:00,16:00-18:00; Mo,We,Fr 09:00-12:00";limited;10437
+node;3694035418;52.489775900000005;13.3488311;Tierarztpraxis Dr. med. vet. Gerald Schmid;;;Dr. med. vet. Gerald Schmid;;;"Mo-We,Fr 10:00-14:00; Th 15:00-18:00";yes;10781
+node;3754655246;52.5241824;13.3359576;Tierarzt Dr. Ferencz;;;;;;"""'Weiter Terminsprechstunde. Bitte rufen Sie an 030-3988 9278'""";no;10555
+node;3786067403;52.51549979999999;13.2608183;Tierarztpraxis Tierlieb;;;Frau Annette Oehler;;;"Mo-Fr 09:00-13:00, Mo,Tu,Th 14:00-18:00; Sa 09:30-11:00";;14052
+node;3826013974;52.49765239999999;13.3504475;Tierarztpraxis am Nollendorfplatz;;;Dr. Petra Birkefeld & Dr. Elisabeth Nolte;;;"Mo-Tu 10:00-12:00,17:00-19:00; We 17:00-19:00; Th 10:00-12:00,16:00-18:00; Fr 10:00-14:00; Sa ""by appointment""";no;10777
+node;3905732054;52.445997399999996;13.330777500000002;Tierarztpraxis Tobias Krause;;;;;;"Mo-Fr 09:30-12:00,16:30-19:00; Sa 10:00-12:00";;
+node;3906998156;52.50978820000001;13.4509749;Tierheilpraxis Kreuzberg;;;;;;"Mo,We,Fr 11:00-17:00; Tu,Th 14:00-20:00";no;10243
+node;3911381119;52.43313599999998;13.2749799;Katharina Andreas;;;;;;"Mo-Fr 15:00-18:00; Tu,Th 09:00-12:00";;14167
+node;4014948628;52.5278578;13.624376500000002;Tierarztpraxis am Wildrosengehölz;;;;;;"Mo-Sa 08:00-20:00; Su 10:00-16:00 ""Notfall""";yes;
+node;4080579671;52.43468169999999;13.544154;Dr. med. vet. Susann Zimmer;;;;;;"Mo 10:00-12:00,16:00-18:00; Tu 10:00-12:00,16:00-19:00; We 10:00-14:00; Th 15:00-19:00; Fr 10:00-14:00";;12489
+node;4137973040;52.4259329;13.3186185;Tierpraxis Dr. Gerriets;;;;;;"Mo 10:00-13:00,17:00-19:00; Tu 10:00-12:00; We 17:00-19:00; Th 10:00-12:00; Fr 10:00-12:00";;12207
+node;4174131466;52.566167199999995;13.4090789;Tierarztpraxis Dr. med. vet. Joachim Kirchner;;;Dr. med. vet. Joachim Kirchner;;;"Mo-Fr 14:00-18:00; Tu,Th 09:00-12:00,14:00-18:00";no;13187
+node;4366353588;52.51794559999999;13.2866144;Tierarztpraxis Am Westend;;;;;;"Mo,Tu,Th,Fr 10:00-13:00,17:00-19:00; We,Sa 10:00-13:00";;
+node;4412304406;52.5105206;13.3075345;Tierarztpraxis Alexandra Sypitzki;;;;;;Mo-Fr 08:30+;no;10627
+node;4462896482;52.55096149999999;13.4068685;Tierphysiotherapeut Lenk;;;;;;;;10439
+node;4686885506;52.4358777;13.2310121;Tierarztpraxis Dr. Dorothea Werning;;;Dr. Dorothea Werning;;;"Mo, Tu, Th 10:00-13:00, 17:00-19:00; We 10:00-13:00, 17:00-20:00; Fr 10:00-17:00";;14163
+node;4709401189;52.498165900000004;13.5208894;Tiergesundheitszentrum;;;;;;"Mo-Sa 10:00-12:00, Mo-Fr 15:00-19:00, Sa 10:00-12:00; PH off";yes;
+node;4715820728;52.428896;13.3758384;Kleintierpraxis Jan Schneider;;;;;;"Mo,We,Fr 10:00-13:00,15:00-19:00; Tu,Th 17:00-21:00; Sa-Su 11:00-14:00";no;12277
+node;4789962778;52.5289464;13.3357023;Tierarztpraxis Oldenburger Straße;;;;;;"Mo 10:00-12:00,15:00-18:00; Tu 10:00-14:00,18:00-20:00; We 10:00-12:00,15:00-18:00; Th 10:00-14:00,18:00-20:00; Fr 10:00-12:00,15:00-18:00; Sa 09:00-11:00";no;10551
+node;4809992565;52.5694182;13.4001258;Tierarztpraxis am Burgerpark;;;;;;"Mo,We 14:00-19:00; Tu,Th 09:00-14:00; Fr 10:00-15:00";no;13187
+node;5029362624;52.537373200000005;13.2664047;;;;;;;;;13629
+node;5090019016;52.5488636;13.4513273;Tierarztpraxis Dr.med.vet. Cordula Nitschke;;;Dr.med.vet. Cordula Nitschke;;;"Mo 09:00-11:00, 16:00-18:00,
+Tu 09:00-11:00, 16:00-18:00,
+We 09:00-11:00,
+Th 09:00-11:00, 16:00-18:00,
+Fr 09:00-11:00, 16:00-18:00,
+Sa 10:00-12:00,
+Su off";yes;13086
+node;5166206721;52.564046100000006;13.5033148;Kleintierpraxis Ralf Boxhammer;;;;;;;no;13051
+node;5190500390;52.51401079999999;13.408851000000002;Tierarztpraxis Ralf Neuer;;;;;;;;10179
+node;5297162644;52.48970979999999;13.3392413;Vets for cats;;;;;;"Mo-Th 09:00-19:00; Fr,Sa 09:00-16:00";limited;10779
+node;5326151790;52.5502349;13.408248;Tierarztpraxis Lenk;;;;;;Mo-Fr 08:00-19:00, Sa 09:00-18:00, Su 10:00-18:00;no;
+node;5357470034;52.5470756;13.4082736;Tierarztpraxis am Mauerpark;;;;;;Mo-Fr 09:00-19:00;limited;
+node;5424941690;52.475196799999985;13.340102200000002;Chung & Wahle;;;Tierarztpraxis Chung und Wahle GbR;;;"Mo,Tu,Th,Fr 09:00-18:00; We,Sa 09:00-13:00";limited;12159
+node;5514404517;52.4990938;13.344571;Tierarztpraxis Dr. Klaus Lendner;;;;;;"Mo,Tu,Th,Fr 09:00-12:00,16:00-19:00; We,Sa 09:00-12:00";yes;
+node;5554342322;52.42129249999999;13.3101216;Martyna Pohnke Tierarzt;;;;;;Mo-Fr 09:00-12:00, Mo 16:00-19:00, Th 16:00-20:00;;
+node;5733901242;52.5247542;13.300874900000002;Dr. Miriam Oczipka;;;;;;"Mo-We 09:00-12:00,16:00-19:00; Th,Fr 09:00-12:00";no;10589
+node;5762374254;52.4637752;13.4852571;Dr. med. vet. Sven Albrecht;;;;;;"Mo,We,Fr 09:00-12:00,15:00-19:00; Tu,Th 09:00-12:00,13:00-15:00";no;12437
+node;6270311794;52.3889212;13.3905608;Dr. Wegeler;;;;;;"""nach Vereinbarung""";;
+node;6344954141;52.49544039999999;13.3293192;Tierarztpraxis Hohenzollerndamm 3;;;Dr. A. Randelhoff;;;"Mo-Tu,Th-Fr 10:00-12:30,17:00-19:00; We 18:00-20:00; Sa 11:00-13:00";no;10717
+node;6449519970;52.48007069999999;13.5205309;Tierarztpraxis Anke Meeuw;;;;;;"Mo 11:00-17:00; Tu 13:00-19:00; We 09:00-15:00; Th 12:00-19:00; Fr-Sa 09:00-12:00";yes;
+node;6470421529;52.4748376;13.4534973;Tierarztpraxis Sonnenallee;;;Dr. Jana Kudritzki & Daniel Kitzing;;;"Mo-Fr 09:00-12:00,16:00-20:00; Sa 11:00-13:00 || ""und nach Vereinbarung""";no;12059
+node;6509362833;52.517748799999985;13.466110700000002;Tierarztpraxis Laskawy;;;;;;"Mo,We 14:00-19:00; Tu,Th 08:00-13:00; Fr 08:00-13:00,14:00-19:00";yes;
+node;6603772445;52.5687932;13.3794234;neko Tiergesundheit;;;Jennifer Geiseler;;;"Tu 15:00-19:00; We 10:00-15:00; Th 15:00-19:00";no;
+node;6705031970;52.509451399999996;13.4645357;Kleintierpraxis Dirk Oschika;;;;;;Mo,Tu,Th 09:00-11:00,15:00-19:00;no;10245
+node;6982811309;52.52401239999999;13.3023832;Vogelpraxis;;;;;;;limited;10589
+node;7211094992;52.53330259999999;13.4292251;Rex Tierarztpraxis;;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-16:00";no;10405
+node;7227468226;52.60472790000001;13.298452;Fahrpraxis Feske;;;Dr. med. vet. Dana Feske;;;"Mo-Fr 08:00-20:00 open ""telefonisch erreichbar""";;13509
+node;7310483025;52.5407903;13.4154364;Tierarztpraxis Claudia Handke;;;;;;"Mo 10:00-13:00, 16:00-20:00; Tu 10:00-15:00; We 10:00-15:00; Th 10:00-13:00, 15:00-19:00; Fr 10:00-13:00, 15:00-18:00";no;10435
+node;7326193661;52.49555139999999;13.2968989;Dr. Angelika Block;;;;;;"Mo-Tu 10:00-12:00,16:00-18:30; We 16:00-18:30; Th-Fr 10:00-12:00,16:00-18:30; Sa 10:00-12:00";limited;
+node;7478178484;52.4183404;13.3320075;Lorenz;;;;;;;;
+node;7546074503;52.4726236;13.335030000000001;Wolf & Tiger;;;MyVet GmbH;;;;;12159
+node;7609585407;52.47741239999999;13.439113;Tierarztpraxis Denisse Barrera;;;;;;"Mo,Tu,Th,Fr 10:00-17:00; We 10:00-19:00; Sa 10:00-15:00";no;12043
+node;7617449010;52.47412919999999;13.3293259;Angelika Weber;;;;;;Mo-Sa 10:00-12:00, Tu 16:00-19:00, Su 13:00-14:00;;12159
+node;7623775572;52.55190009999999;13.3411969;Tierarztpraxis S. Lattermann;;;;;;"Mo,We 08:00-14:00,13:30-18:30; Tu,Th-Fr 14:00-20:00; PH closed";yes;13351
+node;7643245687;52.51505310000001;13.313050200000001;Tierarztpraxis Otto Suhr;;;;;;Mo-Fr 09:00-19:00;no;
+node;7746191786;52.5877876;13.3651552;;;;;;;;;
+node;7747019462;52.4667894;13.3465937;Tierarztpraxis B. Migdal;;;;;;"Mo,We 10:00-16:00; Tu,Th 16:00-20:00; Fr 12:00-18:00";;12157
+node;7776123991;52.4613066;13.3269746;Silke Sanft;;;;;;"Mo,Tu,Th,Fr 09:00-19:00; We,Sa 09:00-12:00";;12163
+node;7813575354;52.43914749999999;13.215708000000001;Tierarztpraxis am Schlachtensee;;;Dr. Katharina Gröndahl;;;"Mo-Th 09:00-13:00; We,Fr 14:00-18:00; Sa 10:00-14:00";;14129
+node;7937984201;52.4863263;13.4233555;Tierarztpraxis am Hermannplatz;;;;;;"Mo-Fr 10:00-12:00, 15:00-18:00; Sa 10:00-11:00; Su, PH off";;12049
+node;7978440760;52.56910030000001;13.3612016;Dr. L. Chelminski;;;;;;Mo-Tu,Th-Fr,Su 08:30-11:00,15:30-17:30;no;
+node;8000786185;52.4789701;13.3200646;Tierarztpraxis PD Dr. med. vet. Thomas Göbel;;;;;;"Mo-Fr 09:00-19:00; Sa 10:00-13:00; Su 11:00-12:00";;10713
+node;8068408243;52.48884129999999;13.311013100000002;Berliner Tierarztpraxis;;;"Dr. med. vet. S. Heinemann;Beatrix Strathmann";;;"Mo,Tu,Th,Fr 07:00-12:00,16:00-18:00; We 07:00-12:00; Sa 08:00-12:00";;10713
+node;8068513185;52.496199099999984;13.2853794;Naturheilkunde für Tiere;;;Petra Clausius;;;;;10711
+node;8330198884;52.6045044;13.3664162;Tierärztliche Gemeinschaftspraxis Blessing & Richter;;;;;;"Mo-Fr 09:00-19:00; Sa 09:00-11:00; Su off";;13439
+node;8330236501;52.470909799999994;13.325497700000001;Katharina Dralle;;;;;;;;12161
+node;8357625079;52.6139984;13.316783;Tierarztpraxis Matthias Müller;;;;;;"Mo-Fr 11:00-13:00, 18:00-20:00; Sa-Su11:00-13:00; PH 11:00-13:00";yes;13467
+node;8579480418;52.51894709999999;13.342725700000003;Tierärzteteam Hansavet GmbH;;;;;;Mo-Fr 10:00-15:00,16:00-19:00;limited;10557
+node;8691573555;52.485447400000005;13.3367552;"Dr. Kurt Helmich;Dr. Dieter Oelke";;;;;;;;10825
+node;8844721918;52.5826045;13.40387;Am Schlosspark;;;;;;"Mo-Fr 10:00-12:00,16:00-19:00; Sa 10:00-12:00";yes;
+node;8850856432;52.4240806;13.3948851;Tierärztliche Gemeinschaftspraxis für Kleintiere;;;"Thomas Hübner;Birte Nannen";;;;;12107
+node;9038458603;52.4929733;13.433835700000001;Tierärzte-Kreuzberg;;;;;;"Mo-Fr 10:00-24:00,16:00-20:00; PH,Sa,Su 10:00-24:00";;10999
+node;9166121510;52.56000989999999;13.4154386;Tierarztpraxis Dr. Dirk Mauch;;;Dr. Dirk Mauch;;;;yes;13189
+node;9221860122;52.57211859999999;13.4135786;Tierarztpraxis am Amalienpark;;;;;;"Mo,Tu,Th 09:00-12:00,15:00-18:00; We 09:00-12:00; Fr 09:00-15:00";no;
+node;9238314072;52.468652999999996;13.433036300000001;Tierarztpraxis Sarah Watson;;;;;;"We,Fr 09:00-15:00; Sa 10:00-12:00; Mo 09:00-17:00; Tu,Th 11:00-19:00";no;12051
+node;9396508717;52.51439069999999;13.4951561;4 Pfoten;;;;;;"Mo 09:00-12:00,16:00-18:00; Tu 17:00-20:00; We 09:00-12:00; Th 09:00-12:00,16:00-18:00; Fr 09:00-12:00,14:00-16:00";no;10365
+node;9400600599;52.52088229999999;13.4462478;Tierarztpraxis Friedrichshain;;;;;;"Mo 09:00-15:00; Tu-We 12:00-15:00; Th 10:30-15:00; Fr 09:00-15:00";;10249
+node;9432134789;52.556357000000006;13.4245524;Praxis für Kleintiermedizin Janine Lenk;;;;;;"Mo,Tu,Th 13:00-19:00; We 17:00-21:00; Fr 10:00-14:00";;13189
+node;9456247850;52.5111185;13.466848400000002;Peter Vogel;;;;;;"Tu, We 10:00-15:00; Th 10:00-12:00; Mo, Fr 10:00-12:00, 16:00-19:00";;
+node;9461140241;52.4607219;13.3195225;Dr. Karin Block;;;;;;"Mo, Fr 09:00-13:00; Tu, Th 14:00-18:00; Sa 09:00-11:00";;12163
+node;9516282788;52.54768479999999;13.4541052;Tierarztpraxis im Komponistenviertel;;;Dr. med. vet Anja Peters;;;"Mo,Fr 09:00-16:00; Tu,Th 12:00-18:00; We 10:00-12:00";no;13088
+node;9653871480;52.4370703;13.349587;Tierarztpraxis Lankwitz;;;;;;"Mo-Tu,Th-Fr 10:00-13:00,15:00-18:00; We,Sa 09:00-12:00";limited;12247
+node;9786575482;52.48703249999999;13.4368022;Tierärztliche Praxis Beck;;;;;;Mo-Fr 09:00-11:00,15:00-19:00;no;12045
+node;9880855648;52.42278650000001;13.3566908;Tierarztpraxis Marion Bickert;;;;;;"Mo-Fr 09:00-11:00,16:00-18:00; Sa 09:30-10:30";;12249
+node;10003860025;52.5133005;13.293781800000001;Teresa Lankes;;;;;;Mo,We,Fr 09:00-11:00, Mo-Fr 16:00-18:00;;
+node;10169596123;52.4564344;13.436790800000002;Patrick O. Bolz;;;;;;"Mo-Fr 10:00-12:00,16:00-19:00; PH,Sa,Su 10:00-12:00";;
+node;10169838053;52.48642199999999;13.5746936;Tierarztpraxis Kaulsdorf-Süd;;;Friederike Juraske;;;"Tu,Th,Sa 10:00-12:00, Mo,Tu,Th 15:00-20:00, We,Fr 15:00-19:00; PH off";;
+node;10180980038;52.487292599999996;13.325904600000001;Tierarztpraxis Gasteiner Straße;;;"Dr. Heike Hübner;Dr. Carolin Hallmann";;;;;10717
+node;10781978832;52.4873166;13.6046801;;;;;;;;;
+node;10816474165;52.43380949999999;13.2466898;Valera;;;;;;24/7;;
+node;10944187119;52.5743133;13.5465736;Tierarztpraxis am Tierheim Berlin;;;;;;"Mo-Fr 10:00-20:00; Sa,Su 10:00-17:00; PH 11:00-14:00";;
+node;10946259246;52.5134999;13.277486600000001;Praxis für Tierzahnheilkunde;;;Dr. med. vet. Helmut Rux;;;"""nach Vereinbarung""";;14050
+node;10956712577;52.5211838;13.646580900000002;Tierarztpraxis Birkenstein  Dr. med. vet H. Fuhrmann und Team;;;;;;Mo-Fr 09:30-11:00, Mo,Tu,Th,Fr 16:30-19:00, Sa 14:00-16:00;;
+node;11008683231;52.636563;13.5022262;Tierarztpraxis Alt-Buch;;;Tierärztin Lydia Klemer;;;"Mo,Fr 09:00-16:00; Tu-Th 09:00-12:00, Tu,Th 16:00-19:00; Sa[1] 10:00-12:00; PH off";;13125
+node;11052551506;52.55078619999999;13.1685048;Ute Teutenberg;;;;;;"Mo-Fr 08:00-12:00,15:00-18:00; We 08:00-12:00,17:00-20:00";no;
+node;11101616402;52.42574100000001;13.4838753;Tierarzt Bello & Co.;;;;;;;;
+node;11201794003;52.43619619999999;13.2660844;Tierarztpraxis Dr. Pollmann;;;;;;"Tu, Th 09:00-15:00; We, Fr 13:00-19:00; Sa 11:00-16:00";;14169
+node;11313866984;52.46780780000001;13.378360500000001;Dr. Fenina + Burwieck;;;;;;;;12103
+node;11345799891;52.50735079999999;13.456983300000001;Rex;;;;;;"Mo-Fr 08:00-20:00; Sa 09:00-16:00";yes;
+node;11556295677;52.49150900000001;13.3183436;Tierärztliche Gemeinschaftspraxis;;;"Antje Stolle-Malorny;Jens Vöster;Dr. med. vet. Iris Vöster";;;;;10713
+node;11717159971;52.4807206;13.425592;Rex Tierarztpraxis;;;;;;Mo-Sa 08:00-20:00;;12049
+node;11847097396;52.4583689;13.3734169;Kleintierkardiologie Tempelhof;;;Sinah Dohlen;;;"Mo-Th 08:00-18:00; PH off";yes;12103
+node;11985547873;52.6164598;13.4890268;Tierarztpraxis Kutzner;;;;;;"Mo-We,Fr 09:00-12:00,16:30-19:30; Th,Sa 09:00-12:00";;13125
+node;12108668170;52.52517220000001;13.408013;Tierarztpraxis - Dr. med. vet. Dirk Emmelmann, Dr. med. vet. Albrecht Fengler;;;;;;"Mo, Tu, Th, Fr 09:00-12:00, 15:00-19:00; We 15:00-19:00";no;
+node;12219145454;52.445601499999995;13.302066500000002;Tierarztpraxis & Katzenbetreuung am Botanischen Garten;;;Daniela Friedrich;;;"Mo, We 10:00-19:00; Tu, Th 08:30-14:00; Sa 10:00-12:00; Fr 10:00-14:00";;
+node;12238881093;52.4922101;13.447823;Janine Bräuer;;;Janine Bräuer;;;"Mo 10:00-12:00,13:00-16:00; Tu 16:00-19:00; We 12:00-17:00; Fr,Sa 10:00-12:00; Th,Su off";;12435
+node;12793397931;52.4160917;13.4047411;Tierärztezentrum Birte Nannen;;;;;;;;12349
+node;12849196704;52.5399544;13.4849492;Praxis für Kleine Haustiere Dr. Niels Lösch;;;;;;"Mo-We, Fr 10:00-12:00; Mo, Tu, Th 16:00-19:00; Fr 16:00-18:00; Sa 11:00-12:30";;
+node;12851066023;52.548692800000005;13.3531883;Dr. Pastor;;;;;;"Mo-Fr 09:00-11:00,16:00-19:00; Sa,Su 14:00-16:00";;13353
+node;12877756489;52.44063939999999;13.6866147;Tierarzt Dr. Sonnenberg;;;Frau Dr. Susanne Sonnenberg;;;"Mo,Fr 09:00-19:00; Tu,Th 07:00-13:00; We 13:00-20:00; Sa 09:00-13:00; Su,PH off";no;
+node;12989186501;52.535063699999995;13.419688;Tierarztpraxis am Wasserturm;;;;;;;;10405
+node;13169469903;52.5087257;13.1804483;Haveldüne;;;;;;;;
+node;13188941112;52.439943299999996;13.2754078;Praxis für Vögel & Reptilien;;;Dr. Mandy Carnarius;;;"Mo 09:00-13:00; Tu 15:00-19:00; We 09:00-13:00,15:00-19:00; Th 09:00-13:00; Fr 09:00-13:00,15:00-19:00";;14169
+node;13344679483;52.5937039;13.328299900000001;Tierartzpraxis Sybille Schickert;;;;;;;;
+node;13358308355;52.45264800000001;13.139174999999998;Roux;;;;;;;;
+node;13602185590;52.5479758;13.3557329;Steffen Wiesner;;;;;;;;
+node;13801627298;52.5950027;13.4640142;Tiergesundheitszentrum Pankow;;;;;;24/7;;13129
+node;13830667055;52.53103;13.4275723;Natalia Rotgang;;;;;;"Mo-Th 09:00-13:00,17:00-19:00; Fr 09:00-13:00; Sa 13:00-16:00; Su off";;
+node;13831601103;52.44671280000001;13.6249208;Lange;;;;;;;;
+node;13874042051;52.51206239999999;13.4932951;BerlinVets Zentrum für Kleintiermedizin Adam&Lehmann GbR;;;;;;"Mo-Tu,Th-Fr 09:00-20:00; We 15:00-20:00";limited;
+node;13903589972;52.517471300000004;13.479803700000001;Dr. J. Bauer;;;;;;"Mo,Tu,Th,Fr 09:00-11:00,16:00-19:00; We 09:00-11:00";;
+node;14271988601;52.5989686;13.2925482;Tierarztpraxis am Fließtal;;;;;;;;13509
+node;14300567569;52.46563299999998;13.3806474;Tierarztpraxis König;;;;;;"""Sprechzeiten: Mo-Fr 10:00-12:00 Uhr + nach Vereinbarung""";no;
+node;14381442608;52.489303;13.3453517;Rex;;;Rex Operations GmbH;;;"Mo-Fr 08:00-20:00; Sa 09:00-16:00";;10823
+way;24921047;52.56383603355039;13.325898384712337;Das Veterinärmedizinische Zentrum Berlin;;;Kai S. Rödiger;;;24/7;;13405
+way;28608972;52.57484167749343;13.351276845699829;Zete Marton;;;;;;Mo-Fr 09:00-12:00, Mo,Th 16:00-19:00, Tu,We,Fr 15:00-18:00;no;13407
+way;71173694;52.55555539486131;13.553247578723907;Tierärztliche Klinik für Kleintiere;;;;;;24/7;yes;12679
+way;89101208;52.492649983598234;13.536918159764165;Tierarztpraxis Kathrin Böhm;;;Kathrin Böhm;;;"Th 10:00-18:00; Tu,We 10:00-19:00; Fr 10:00-15:00; Mo 10:00-17:00";limited;10318
+way;117230559;52.48761569716233;13.266615867067252;Tierartzpraxis Gotthardt;;;;;;;;14193
+way;163836866;52.50873002298381;13.555735534163825;Tierklinik Berlin-Biesdorf;;;;;;"Mo-Fr 08:00-13:00,15:00-20:00; Sa 09:00-12:00";no;12683
+way;286010852;52.53114943495774;13.148550095416255;Tierarztpraxis Dr. Christine Mueller;;;;;;;;13591
