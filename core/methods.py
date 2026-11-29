@@ -1,4 +1,4 @@
-import os
+﻿import os
 import json
 
 import numpy                         as np
@@ -321,8 +321,8 @@ def _download_date(pdict, label):
 @ht.timer
 def make_streamlit_app(pdict, df_residents):
     """Makes Streamlit App: Pet-friendly OSM Explorer for Berlin"""
-    st.set_page_config(page_title="Berlin Dog & Pet-Friendly Guide", page_icon="🐕", layout="wide")
-    st.title("🐕 Berlin Dog & Pet-Friendly Neighborhood Guide")
+    st.set_page_config(page_title="OpenStreetMap Berlin: Places and Supply", layout="wide")
+    st.title("OpenStreetMap Berlin: Places and Supply")
     st.caption(
         "Compare off-leash dog parks, veterinary clinics, and pet shops across Berlin postal codes (PLZ) and districts."
     )
