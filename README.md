@@ -4,6 +4,7 @@ An interactive Streamlit & OpenStreetMap (OSM) geovisualization app designed to 
 
 
 - **Streamlit App:** [Open Live App](https://berlinbot-fw7vpvj2fryhv7kzhpilys.streamlit.app/)
+- **Project Documentation:** [View Documentation (PDF)](documentation.pdf)
 
 ## Features
 - **Interactive Maps:** Choropleth, Heatmap, and Clustered Point views built with Folium and GeoPandas.
@@ -17,3 +18,4 @@ An interactive Streamlit & OpenStreetMap (OSM) geovisualization app designed to 
    python -m venv .venv
    source .venv/bin/activate   # Windows: .venv\Scripts\activate
    pip install -r requirements.txt
+
