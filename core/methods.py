@@ -321,8 +321,8 @@ def _download_date(pdict, label):
 @ht.timer
 def make_streamlit_app(pdict, df_residents):
     """Makes Streamlit App: Pet-friendly OSM Explorer for Berlin"""
-    st.set_page_config(page_title="OpenStreetMap Berlin: Places and Supply", layout="wide")
-    st.title("OpenStreetMap Berlin: Places and Supply")
+    st.set_page_config(page_title="Berlin Dog & Pet-Friendly Guide", page_icon="🐕", layout="wide")
+    st.title("🐕 Berlin Dog & Pet-Friendly Neighborhood Guide")
     st.caption(
         "Compare off-leash dog parks, veterinary clinics, and pet shops across Berlin postal codes (PLZ) and districts."
     )
@@ -416,3 +416,4 @@ def make_streamlit_app(pdict, df_residents):
     # ---- Chat assistant (LLM) - provided, see core/chat.py -------------------
     ctx = chat.build_context(src, cat, area_label, ind, mtype, key, pts_f, agg, quality)
     chat.render_chat(ctx, pdict)
+
