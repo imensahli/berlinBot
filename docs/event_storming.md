@@ -33,12 +33,13 @@
 | 17 | Chat assistant | Dog owner | Ask the advisor | Question sent with dashboard context |
 | 18 | Chat assistant | LLM provider | Answer question | Advice shown |
 
-## 3. Future Events (Planned Functionalities)
-* **Districts compared** *(Priority 1)*
-* **Vets filtered by Saturday availability** *(Priority 2)*
-* **Tests passed** *(Priority 3)*
-* **Dog park boundaries displayed**
-* **Chat answers generated across all 3 sources**
+## 3. Future Events & Priorities
+
+1. **Districts compared** *(Priority 1)* — Side-by-side comparison of districts across multiple pet-friendliness indicators.
+2. **Vets filtered by Saturday availability** *(Priority 2)* — Filtering veterinary clinics by weekend/Saturday opening hours.
+3. **Chat answers generated across all 3 sources** *(Priority 3)* — Enabling the LLM advisor to synthesize responses using all data sources simultaneously.
+4. **Tests passed** — Automated validation and quality checks across the data pipeline and spatial analysis modules.
+5. **Dog park boundaries displayed** — Rendering exact polygon boundaries for dog parks on the map rather than single center points.
 
 ## 4. Hotspots (Open Questions & Risks)
 * Large forest off-leash zones (e.g., Grunewald, Hakenfelde) are reduced to a single centroid point marker rather than polygon boundaries.
