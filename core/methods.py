@@ -13,7 +13,11 @@ from streamlit_folium                import st_folium
 import core.HelperTools              as ht
 import core.chat                     as chat
 from config                          import pdict as CFG      # only for CRS and thresholds
-
+# Import category-filtering domain logic.
+from osm_berlin.geo_analysis.domain.filters import (
+    _split_values,
+    filter_category,
+)
 
 # =============================================================================
 # 1) Loading
@@ -64,11 +68,6 @@ def assign_area(gdf_points, gdf_areas, key):
     return joined
 
 
-def _split_values(series):
-    """'italian;pizza' -> ['italian', 'pizza'] (empty list if missing)"""
-    return series.fillna("").astype(str).str.split(";").apply(lambda v: [x.strip() for x in v if x.strip()])
-
-
 def category_options(gdf, col, n=10):
     """The n most frequent values of a (multi-valued) attribute, for the dependent menu"""
     if col not in gdf.columns:
@@ -79,13 +78,6 @@ def category_options(gdf, col, n=10):
     return exploded.value_counts().head(n).index.tolist()
 
 
-def filter_category(gdf, col, category):
-    """Keeps objects that have <category> among their values (cuisine=italian;pizza counts for both)"""
-    if category == "All" or col not in gdf.columns:
-        return gdf
-    vals = _split_values(gdf[col])
-    mask = vals.apply(lambda lst: category in lst)
-    return gdf[mask].copy()
 
 # =============================================================================
 # 3) Indicators
