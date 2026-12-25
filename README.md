@@ -178,6 +178,24 @@ berlinBot/
 
 The existing `core/` modules remain in place. The new packages represent the initial DDD structure and are intended to support gradual refactoring.
 
+### Architecture Diagrams and Exercise Documentation
+
+The following documents describe our Event Storming, bounded contexts, UML models, and selected development priorities.
+
+| Document | Link |
+|---|---|
+| Event Storming and Context Map | [Step 1 Documentation](docs/event_storming.md) |
+| Bounded Context Map | [Context Map](docs/context_map.png) |
+| Domain Glossary | [Glossary](docs/glossary.md) |
+| Priorities and User Stories | [Step 2 Documentation](docs/priorities_and_user_stories.md) |
+| Use Case Diagram | [Use Case Diagram](docs/use_case.png) |
+| Proposed Class Diagram | [Class Diagram](docs/class_diagram.png) |
+| Proposed Sequence Diagram | [Sequence Diagram](docs/sequence.png) |
+| DDD Folder Structure | [Folder Structure](docs/DDD_folder_structure.png) |
+| Automated Test Evidence | [Pytest Screenshot](docs/pytest.png) |
+
+The UML class and sequence diagrams describe proposed extensions. The district comparison, Saturday veterinary filter, and three-source chatbot are not yet implemented.
+
 ## 5. Domain Logic Refactoring
 
 As the first DDD refactoring step, two functions were extracted from `core/methods.py` into:
@@ -277,27 +295,37 @@ Based on the team's Event Storming and prioritization, three future functionalit
 
 ### Priority 1 — District Comparison
 
-Allow dog owners to compare the availability of pet-related facilities between two Berlin districts.
+Allow dog owners to compare two Berlin districts side by side using dog parks, veterinary clinics, and pet shops.
 
-This feature will support comparisons using facility counts and demographic indicators.
+Both districts will use the same selected indicator: total count, per km², or per 10,000 residents. Results will include unavailable values and relevant data-quality warnings.
+
+**Estimated effort:** MEDIUM.
 
 ### Priority 2 — Saturday Veterinary Availability
 
-Allow users to filter veterinary clinics according to Saturday opening hours.
+Allow users to filter veterinary clinics according to their recorded opening hours for a selected Saturday date.
 
-This feature will help pet owners identify clinics that may be available during weekends.
+OSM `opening_hours` expressions will be evaluated using a suitable parser. The result will be classified as:
 
-The result depends on the availability and reliability of OSM opening-hours data.
+- `OPEN` — an opening interval is confirmed by the evaluated schedule.
+- `CLOSED` — no opening interval is confirmed for that date.
+- `UNKNOWN` — the schedule is missing, invalid, ambiguous, or unsupported.
+
+These results describe recorded opening hours, not guaranteed real-world availability.
+
+**Estimated effort:** HIGH.
 
 ### Priority 3 — Cross-Source AI Chatbot
 
-Extend the chatbot to answer questions across all three pet-related data sources:
+Extend the chatbot to use all three pet-related data sources together:
 
 - Dog parks
-- Pet shops
 - Veterinary clinics
+- Pet shops
 
-This would allow users to ask questions comparing different types of facilities.
+Geo Analysis will calculate district statistics across the three sources. The chatbot will receive structured statistics, source dates, and quality warnings to generate evidence-based explanations.
+
+**Estimated effort:** HIGH.
 
 These are planned improvements rather than features completed during the initial DDD restructuring task.
 
