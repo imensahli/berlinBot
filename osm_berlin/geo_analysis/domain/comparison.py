@@ -11,6 +11,8 @@ class SourceComparison:
     source: str
     value_a: float | None
     value_b: float | None
+    reason_a: str | None = None
+    reason_b: str | None = None
 
     @property
     def difference(self) -> float | None:
@@ -41,6 +43,23 @@ class ComparisonResult:
             if comparison.difference is not None
         )
 
+def _calculate_for_source(
+    area: Area,
+    counts: Mapping[str, int],
+    source: str,
+    indicator: Indicator,
+) -> tuple[float | None, str | None]:
+
+    if source not in counts:
+        return None, "Facility data unavailable for this source."
+
+    value = indicator.calculate(area, counts[source])
+
+    if value is None:
+        return None, indicator.unavailable_reason(area)
+
+    return value, None
+
 
 def compare_areas(
     area_a: Area,
@@ -54,16 +73,12 @@ def compare_areas(
     comparisons = []
 
     for source in source_names:
-        value_a = (
-            indicator.calculate(area_a, counts_a[source])
-            if source in counts_a
-            else None
+        value_a, reason_a = _calculate_for_source(
+            area_a, counts_a, source, indicator
         )
 
-        value_b = (
-            indicator.calculate(area_b, counts_b[source])
-            if source in counts_b
-            else None
+        value_b, reason_b = _calculate_for_source(
+            area_b, counts_b, source, indicator
         )
 
         comparisons.append(
@@ -71,6 +86,8 @@ def compare_areas(
                 source=source,
                 value_a=value_a,
                 value_b=value_b,
+                reason_a=reason_a,
+                reason_b=reason_b,
             )
         )
 

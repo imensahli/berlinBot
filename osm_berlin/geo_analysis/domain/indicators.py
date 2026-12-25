@@ -2,7 +2,9 @@
 from abc import ABC, abstractmethod
 from math import isfinite
 
-from osm_berlin.geo_analysis.domain.area import Area
+from shapely.lib import area
+
+from osm_berlin.geo_analysis.domain.area import Area, MIN_RESIDENTS
 
 
 def _validate_count(count: int) -> None:
@@ -25,6 +27,9 @@ class Indicator(ABC):
     @abstractmethod
     def unit(self) -> str:
         pass
+
+    def unavailable_reason(self, area: Area) -> str:
+        return "Indicator cannot be calculated with the available data."
 
 
 class CountIndicator(Indicator):
@@ -59,6 +64,8 @@ class PerKm2Indicator(Indicator):
 
     def unit(self) -> str:
         return "facilities per km²"
+    def unavailable_reason(self, area: Area) -> str:
+        return "Area size must be a positive, finite value in km²."
 
 
 class Per10kResidentsIndicator(Indicator):
@@ -81,3 +88,11 @@ class Per10kResidentsIndicator(Indicator):
 
     def unit(self) -> str:
         return "facilities per 10,000 residents"
+    def unavailable_reason(self, area: Area) -> str:
+        if area.residents is None:
+            return "Population data is unavailable."
+
+        return (
+            f"Population below the minimum threshold "
+            f"of {MIN_RESIDENTS} residents."
+    )
