@@ -153,6 +153,11 @@ berlinBot/
 │   │   ├── __init__.py
 │   │   └── domain/
 │   │       ├── __init__.py
+│   │       ├── area.py
+│   │       ├── point_of_interest.py
+│   │       ├── indicators.py
+│   │       ├── comparison.py
+│   │       ├── saturday_availability.py
 │   │       └── filters.py
 │   │
 │   ├── visualization/
@@ -168,7 +173,11 @@ berlinBot/
 ├── tests/
 │   └── geo_analysis/
 │       └── domain/
-│           └── test_filters.py
+│           ├── test_filters.py
+│           ├── test_indicators.py
+│           ├── test_point_of_interest.py
+│           ├── test_comparison.py
+│           └── test_saturday_availability.py
 │
 ├── docs/
 ├── datasets/
@@ -176,7 +185,11 @@ berlinBot/
 └── README.md
 ```
 
-The existing `core/` modules remain in place. The new packages represent the initial DDD structure and are intended to support gradual refactoring.
+The existing `core/` modules remain in place to preserve the functionality of the current Streamlit application during the architectural refactoring.
+
+The `geo_analysis/domain/` package now contains implemented domain entities, indicator strategies, district comparison logic, and Saturday veterinary availability rules. These components are independent of Streamlit, GeoPandas, and external services.
+
+The Application and Infrastructure layers will connect the implemented domain logic to the data repositories and user interface as part of Exercise 2.
 
 ### Architecture Diagrams and Exercise Documentation
 
@@ -189,12 +202,19 @@ The following documents describe our Event Storming, bounded contexts, UML model
 | Domain Glossary | [Glossary](docs/glossary.md) |
 | Priorities and User Stories | [Step 2 Documentation](docs/priorities_and_user_stories.md) |
 | Use Case Diagram | [Use Case Diagram](docs/use_case.png) |
-| Proposed Class Diagram | [Class Diagram](docs/class_diagram.png) |
-| Proposed Sequence Diagram | [Sequence Diagram](docs/sequence.png) |
+| Domain Class Diagram | [Class Diagram](docs/class_diagram.png) |
+| District Comparison Sequence Diagram (Target Architecture) | [Sequence Diagram](docs/sequence.png) |
+| Layer Responsibility Mapping | [Layer Map](docs/layers.md) |
+| Clean Architecture Package Diagram | [Package Diagram](docs/package_diagram.png) |
+| Saturday Availability Domain Diagram | [Saturday Domain Diagram](docs/saturday_domain_diagram.png) |
 | DDD Folder Structure | [Folder Structure](docs/DDD_folder_structure.png) |
 | Automated Test Evidence | [Pytest Screenshot](docs/pytest.png) |
 
-The UML class and sequence diagrams describe proposed extensions. The district comparison, Saturday veterinary filter, and three-source chatbot are not yet implemented.
+The UML class diagrams reflect the implemented Geo Analysis domain models, including indicator strategies, district comparison, and Saturday veterinary availability.
+
+The sequence and package diagrams describe the target Clean Architecture structure for Exercise 2. The domain calculations and Saturday availability rules have been implemented and tested, while the Application Layer, Infrastructure adapters, and Streamlit integration are being developed.
+
+The three-source chatbot extension remains a planned feature.
 
 ## 5. Domain Logic Refactoring
 
@@ -235,24 +255,115 @@ These functions are independent of Streamlit, file operations, external APIs, an
 
 The existing `core/methods.py` imports them from the new domain package, allowing the original application interface to remain unchanged.
 
+### Exercise 2 — Domain Layer Implementation
+
+The Geo Analysis domain has been extended with domain entities, indicator strategies, district comparison logic, and Saturday veterinary availability rules.
+
+**Domain Classes**
+
+| Module | Classes / Functions | Responsibility |
+|---|---|---|
+| `area.py` | `Area` | Represents a geographic area and validates the minimum population requirement. |
+| `point_of_interest.py` | `PointOfInterest` | Represents an OSM facility and validates geographic coordinates. |
+| `indicators.py` | `Indicator`, `CountIndicator`, `PerKm2Indicator`, `Per10kResidentsIndicator` | Implements three interchangeable facility indicators. |
+| `comparison.py` | `SourceComparison`, `ComparisonResult`, `compare_areas()` | Compares two geographic areas across multiple facility sources. |
+| `saturday_availability.py` | `SaturdayStatus`, `SaturdayVet`, `SaturdayAvailabilitySummary`, `summarize_saturday_availability()` | Summarizes veterinary clinics by normalized Saturday availability. |
+
+### Domain Business Rules
+
+The following rules are implemented and covered by unit tests:
+
+- **Minimum population:** The minimum population threshold is defined as `MIN_RESIDENTS = 500`. Population-based indicators return `None` when the population is missing or below this threshold.
+- **Invalid facility counts:** Negative facility counts raise a `ValueError`.
+- **Invalid area size:** Density calculations return `None` when `area_km2` is zero, negative, or non-finite.
+- **Missing versus zero:** A valid zero count produces `0.0`, whereas missing source data produces `None`.
+- **District comparison:** Differences are calculated as District B minus District A. A difference is unavailable when either value cannot be calculated.
+- **Saturday availability:** Veterinary clinics are classified using `OPEN`, `CLOSED`, and `UNKNOWN`. Unknown availability is not treated as confirmed closure.
+
+### Handling Unavailable Comparison Values
+
+The domain distinguishes between unavailable measurements and valid zero values.
+
+- `None` represents an unavailable measurement.
+- `0.0` represents a valid calculated value of zero.
+- `reason_a` and `reason_b` explain why an indicator could not be calculated for the corresponding area.
+
+Unavailable measurements may result from missing facility data, missing or insufficient population, or invalid geographic area sizes.
+
+The `unavailable_reason()` method provides indicator-specific explanations. `CountIndicator` inherits the default implementation, while `PerKm2Indicator` and `Per10kResidentsIndicator` override it.
+
+Negative facility counts are rejected. Differences are calculated as District B minus District A only when both values are available.
+
+### Strategy Design Pattern
+
+The `Indicator` abstract base class defines a common interface through the `calculate()` and `unit()` methods.
+
+Three concrete strategies implement this interface:
+
+- `CountIndicator` — total mapped facilities.
+- `PerKm2Indicator` — mapped facilities per square kilometre.
+- `Per10kResidentsIndicator` — mapped facilities per 10,000 residents.
+
+The Strategy pattern allows different calculations to be selected without modifying the `compare_areas()` function. This reduces conditional logic and supports the Open/Closed Principle.
+
+### Architecture Boundaries
+
+The Domain Layer operates on plain Python objects and contains no Streamlit, GeoPandas, Folium, OSMnx, or external API dependencies.
+
+Geographic processing, spatial joins, and raw OSM `opening_hours` interpretation belong to the Infrastructure Layer. The Domain Layer receives prepared counts, area information, and normalized availability statuses.
+
+The original `core/methods.py` aggregation implementation remains in place until the new Application and Infrastructure layers are integrated.
+
 ## 6. Automated Testing
 
-The project uses **pytest** to verify the behavior of the extracted domain logic.
+The project uses **pytest** to verify domain behavior, business rules, and edge cases. Tests are organized according to the corresponding domain modules.
 
-The tests are located in:
+### Test Structure
 
-`tests/geo_analysis/domain/test_filters.py`
+```text
+tests/geo_analysis/domain/
+├── test_filters.py
+├── test_indicators.py
+├── test_point_of_interest.py
+├── test_comparison.py
+└── test_saturday_availability.py
+```
 
-Four unit tests were implemented:
+### Test Coverage
 
-| Test | Purpose |
-|---|---|
-| `test_filter_multivalued_category` | Verifies filtering of semicolon-separated category values. |
-| `test_filter_all` | Verifies that selecting All returns every location. |
-| `test_filter_pet_shop` | Verifies that only pet shops are returned when selected. |
-| `test_missing_column` | Verifies that a missing category column is handled safely. |
+| Test Module | Test Cases | Verified Behavior |
+|---|---:|---|
+| `test_filters.py` | 4 | Category filtering, multiple values, missing columns and the All option. |
+| `test_indicators.py` | 15 | Facility counts, density calculations, population thresholds and invalid inputs. |
+| `test_point_of_interest.py` | 9 | Valid, missing and invalid geographic coordinates. |
+| `test_comparison.py` | 7 | Three-source comparisons, missing versus zero, insufficient population, invalid values and unavailable-value explanations. |
+| `test_saturday_availability.py` | 3 | OPEN, CLOSED, UNKNOWN and empty veterinary datasets. |
+| **Total** | **38** | **All tests passing** |
 
-### Running Tests
+### Test-Driven Development (TDD)
+
+The implementation follows the Red–Green–Refactor approach:
+
+1. **RED:** Write tests specifying the expected behavior and confirm that they fail before implementation.
+2. **GREEN:** Implement the required functionality and confirm that the tests pass.
+3. **REFACTOR:** Improve the implementation while preserving passing tests.
+
+Separate RED and GREEN commits provide evidence that tests were written before the corresponding implementations.
+
+Examples from the Git history:
+
+| Feature | RED Commit | GREEN Commit |
+|---|---|---|
+| Population-based indicator | `41d75f0` | `9077210` |
+| Count and density indicators | `f808c40` | `28dc97e` |
+| PointOfInterest | `133017e` | `5e74923` |
+| District comparison | `65eab5a` | `8f98d38` |
+| Saturday availability | `506cf2e` | `a8217f0` |
+| Unavailable comparison reasons | `34eeea5` | `4da3442` |
+
+Additional district-comparison edge-case tests were committed as `7bf1d41`.
+
+### Running the Tests
 
 From the repository root, activate the virtual environment:
 
@@ -260,16 +371,16 @@ From the repository root, activate the virtual environment:
 source .venv/bin/activate
 ```
 
-Install pytest if necessary:
+Run the complete test suite:
 
 ```bash
-python -m pip install pytest
+python -m pytest -q
 ```
 
-Run the unit tests:
+Run the domain tests with detailed output:
 
 ```bash
-python -m pytest -v tests/geo_analysis/domain/test_filters.py
+python -m pytest -v tests/geo_analysis/domain/
 ```
 
 ### Verified Test Results
@@ -277,17 +388,12 @@ python -m pytest -v tests/geo_analysis/domain/test_filters.py
 The tests were executed locally using Python 3.12.8 and pytest 9.2.0.
 
 ```text
-test_filter_multivalued_category PASSED
-test_filter_all PASSED
-test_filter_pet_shop PASSED
-test_missing_column PASSED
-
-4 passed in 4.42s
+..................................... [100%]
+38 passed in 0.62s
 ```
+**Result:** All 38 tests passed. The Domain Layer was also manually checked for prohibited framework imports.
 
-**Result:** All four automated unit tests passed.
-
-The existing Streamlit application was also started successfully after the refactoring, confirming that the application remains accessible with the new package structure.
+Application-layer, Infrastructure integration and AST-based architecture tests will be added as the remaining Exercise 2 layers are completed.
 
 ## 7. Planned Future Improvements
 
@@ -300,6 +406,10 @@ Allow dog owners to compare two Berlin districts side by side using dog parks, v
 Both districts will use the same selected indicator: total count, per km², or per 10,000 residents. Results will include unavailable values and relevant data-quality warnings.
 
 **Estimated effort:** MEDIUM.
+
+**Implementation status:** Domain Layer completed and tested. The `compare_areas()` function supports two-district comparisons across multiple facility sources using the Count, PerKm2, and Per10kResidents indicator strategies. Missing data, zero values, invalid area sizes, and insufficient population are covered by unit tests.
+
+Application Layer orchestration, repository integration, quality-warning explanations, and the Streamlit comparison interface remain in development.
 
 ### Priority 2 — Saturday Veterinary Availability
 
@@ -315,6 +425,10 @@ These results describe recorded opening hours, not guaranteed real-world availab
 
 **Estimated effort:** HIGH.
 
+**Implementation status:** Domain Layer completed and tested. `SaturdayStatus`, `SaturdayVet`, and `SaturdayAvailabilitySummary` support the classification and aggregation of veterinary clinics using OPEN, CLOSED, and UNKNOWN statuses.
+
+Parsing raw OSM `opening_hours` expressions, evaluating a selected Saturday date, and connecting the feature to the Application, Infrastructure, and Streamlit layers remain in development.
+
 ### Priority 3 — Cross-Source AI Chatbot
 
 Extend the chatbot to use all three pet-related data sources together:
@@ -327,7 +441,7 @@ Geo Analysis will calculate district statistics across the three sources. The ch
 
 **Estimated effort:** HIGH.
 
-These are planned improvements rather than features completed during the initial DDD restructuring task.
+**Implementation status:** Planned. The existing chatbot processes statistics from the currently selected data source. The extension to include all three sources, their download dates, and associated quality warnings has not yet been implemented.
 
 ## 8. Data Sources and Limitations
 
